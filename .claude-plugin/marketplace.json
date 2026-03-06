@@ -1,0 +1,13 @@
+{
+  "name": "raulalgo-claude-skills",
+  "owner": {
+    "name": "Raul Alvarez"
+  },
+  "plugins": [
+    {
+      "name": "prepare-substack-post",
+      "source": "./plugins/prepare-substack-post",
+      "description": "Concatenates notes and reviews grammar for Substack posting"
+    }
+  ]
+}

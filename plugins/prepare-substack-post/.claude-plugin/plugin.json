@@ -1,0 +1,4 @@
+{
+  "name": "prepare-substack-post",
+  "description": "Takes local notes and prepares them for Substack posting. Concatenates 3-4 notes with proper headings and reviews grammar."
+}
